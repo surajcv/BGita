@@ -1,0 +1,26 @@
+{
+  "name": "bgita-daily-reflection",
+  "version": "1.0.0",
+  "description": "A beautiful single-page daily Bhagavad Gita reflection playbook with Sanskrit verses, audio playback, and multi-language translations.",
+  "keywords": [
+    "bhagavad-gita",
+    "gita",
+    "reflection",
+    "daily",
+    "sanskrit",
+    "spirituality",
+    "meditation"
+  ],
+  "author": "Suraj CV",
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --directory . && echo 'Open http://localhost:8000 in your browser'",
+    "serve": "python3 -m http.server 3000 --directory . && echo 'Serving at http://localhost:3000'",
+    "dev": "echo 'Open index.html in a local server'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/surajcv/BGita.git"
+  }
+}

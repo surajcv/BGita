@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Bhagavad Gita Reflection</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">दैनिक गीता चिंतन</h1>
+                <p class="subtitle">Daily Bhagavad Gita Reflection</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Loading Indicator -->
+            <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading all 700 verses from Bhagavad Gita API...</p>
+            </div>
+
+            <!-- Verse Display -->
+            <section class="verse-section">
+                <div class="api-status">
+                    <p id="verseLoadStatus" class="status-text">Fetching verses from the Bhagavad Gita API...</p>
+                </div>
+                <div class="verse-container">
+                    <!-- Sanskrit Verse -->
+                    <div class="sanskrit-verse">
+                        <div class="verse-reference">
+                            <span id="chapterVerse">Chapter 2, Verse 47</span>
+                            <span id="theme" class="theme-tag">Dharma & Duty</span>
+                        </div>
+                        <div class="devanagari-text">
+                            <p id="sanskritText" class="sanskrit">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।</p>
+                        </div>
+                    </div>
+
+                    <!-- Translation Section -->
+                    <div class="translation-section">
+                        <div class="translation-controls">
+                            <label for="languageSelect" class="label">Select Language:</label>
+                            <select id="languageSelect" class="language-select">
+                                <option value="en">English</option>
+                                <option value="kn">Kannada (ಕನ್ನಡ)</option>
+                                <option value="hi">Hindi (हिंदी)</option>
+                                <option value="ta">Tamil (தமிழ்)</option>
+                                <option value="te">Telugu (తెలుగు)</option>                                
+                                <option value="bn">Bengali (বাংলা)</option>
+                                <option value="fr">French (Français)</option>
+                                <option value="es">Spanish (Español)</option>
+                                <option value="de">German (Deutsch)</option>
+                            </select>
+                        </div>
+                        <div class="translation-text">
+                            <p id="translationText" class="translation">You have a right to perform your prescribed duty, but you are not entitled to the fruits of action...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Controls Section -->
+            <section class="controls-section">
+                <!-- Chapter & Verse Selector -->
+                <div class="verse-selector">
+                    <div class="selector-group">
+                        <label for="chapterSelect" class="label">Chapter:</label>
+                        <select id="chapterSelect" class="verse-select">
+                            <option value="">Select Chapter (1-18)</option>
+                        </select>
+                    </div>
+                    <div class="selector-group">
+                        <label for="verseSelect" class="label">Verse:</label>
+                        <select id="verseSelect" class="verse-select">
+                            <option value="">Select Verse</option>
+                        </select>
+                    </div>
+                    <button id="jumpBtn" class="btn btn-jump" title="Jump to Selected Verse">
+                        <span>🎯 Jump</span>
+                    </button>
+                </div>
+
+                <div class="button-group">
+                    <button id="prevBtn" class="btn btn-nav" title="Previous Verse">
+                        <span class="btn-icon">⬅</span>
+                        <span class="btn-text">Previous</span>
+                    </button>
+                    <button id="playBtn" class="btn btn-play" title="Play/Pause Audio">
+                        <span class="btn-icon">🔊</span>
+                        <span class="btn-text">Play Audio</span>
+                    </button>
+                    <button id="nextBtn" class="btn btn-nav" title="Next Verse">
+                        <span class="btn-text">Next</span>
+                        <span class="btn-icon">➡</span>
+                    </button>
+                </div>
+                
+                <div class="secondary-controls">
+                    <label for="autoPlayCheckbox" class="checkbox-label">
+                        <input type="checkbox" id="autoPlayCheckbox" class="checkbox">
+                        <span>Auto-play next verse</span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Verse Navigation -->
+            <section class="navigation-section">
+                <div class="verse-info">
+                    <p id="verseCount" class="verse-count">Verse 1 of 5</p>
+                </div>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>🕉️ Bhagavad Gita • On the Battlefield of Kurukshetra 🕉️</p>
+                <p class="footer-text">Reflect daily on the eternal wisdom of the Gita</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Hidden Audio Element -->
+    <audio id="audioPlayer" style="display: none;"></audio>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
